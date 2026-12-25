@@ -60,4 +60,4 @@ Contact
 Open to research collaborations, fieldwork, and conversations about inverse problems. I am always happy to discuss research or just chat about geophysics.
 
 - **Email:** bir2113 [at] columbia [dot] edu
-- **Office:** Department of Earth and Environmental Sciences, Lamont-Doherty Earth Observatory, Columbia University, 61 Route 9W, Palisades, NY 10964
+- **Office:** Lamont-Doherty Earth Observatory, Columbia University, 61 Route 9W, Palisades, NY 10964
