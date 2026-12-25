@@ -1,6 +1,6 @@
 # Birotimi1.github.io
 
-Personal academic website of Babatunde Isaac Rotimi (geophysics & seismology, Syracuse University), live at
+Personal academic website of Babatunde Isaac Rotimi (geophysics & seismology, Columbia University and Lamont-Doherty Earth Observatory), live at
 https://birotimi1.github.io. Built with Jekyll from the [Academic Pages](https://github.com/academicpages/academicpages.github.io)
 template (MIT), itself based on Minimal Mistakes.
 
