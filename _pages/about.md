@@ -9,7 +9,7 @@ redirect_from:
 
 *Ekaabo! You have gradient descended into my local minima.*
 
-I am a PhD student in the [Department of Earth and Environmental Sciences](https://eesc.columbia.edu/) at [Columbia University](https://www.columbia.edu/), based at the [Lamont-Doherty Earth Observatory](https://lamont.columbia.edu/) and part of the [Columbia Climate School](https://www.climate.columbia.edu/). I am advised by [Dr. Joshua Russell](https://jbrussell.github.io/). I was previously at [Syracuse University](https://thecollege.syr.edu/earth-sciences-department/), where I remain an affiliate of the [Syracuse University Center for Gravitational Wave Astronomy and Astrophysics](https://gravitationalwaves.syracuse.edu/) and of [Cosmic Explorer](https://cosmicexplorer.org/).
+I am a PhD student in the [Department of Earth and Environmental Sciences](https://eesc.columbia.edu/) at [Columbia University](https://www.columbia.edu/), based at the [Lamont-Doherty Earth Observatory](https://lamont.columbia.edu/) and part of the [Columbia Climate School](https://www.climate.columbia.edu/), where I am advised by [Dr. Joshua Russell](https://jbrussell.github.io/). I was previously at [Syracuse University](https://thecollege.syr.edu/earth-sciences-department/), where I remain an affiliate of the [Syracuse University Center for Gravitational Wave Astronomy and Astrophysics](https://gravitationalwaves.syracuse.edu/) and of [Cosmic Explorer](https://cosmicexplorer.org/).
 
 My research focuses on developing novel algorithms that fuse multiple geophysical data types with physics-informed machine learning for subsurface imaging. I am trained in both active and passive source seismics, alongside other geophysical probing methods and high-performance computing.
 
