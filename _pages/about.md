@@ -9,7 +9,7 @@ redirect_from:
 
 *Ekaabo! You have gradient descended into my local minima.*
 
-I am a PhD student in the [Department of Earth and Environmental Sciences](https://eesc.columbia.edu/) at [Columbia University](https://www.columbia.edu/), based at the [Lamont-Doherty Earth Observatory](https://lamont.columbia.edu/) and part of the [Columbia Climate School](https://www.climate.columbia.edu/). I am advised by [Dr. Joshua Russell](https://jbrussell.github.io/) in the [Russell Seismology Group](https://jbrussell.github.io/). I was previously at [Syracuse University](https://thecollege.syr.edu/earth-sciences-department/), where I remain an affiliate of the [Syracuse University Center for Gravitational Wave Astronomy and Astrophysics](https://gravitationalwaves.syracuse.edu/) and of [Cosmic Explorer](https://cosmicexplorer.org/).
+I am a PhD student in the [Department of Earth and Environmental Sciences](https://eesc.columbia.edu/) at [Columbia University](https://www.columbia.edu/), based at the [Lamont-Doherty Earth Observatory](https://lamont.columbia.edu/) and part of the [Columbia Climate School](https://www.climate.columbia.edu/). I am advised by [Dr. Joshua Russell](https://jbrussell.github.io/). I was previously at [Syracuse University](https://thecollege.syr.edu/earth-sciences-department/), where I remain an affiliate of the [Syracuse University Center for Gravitational Wave Astronomy and Astrophysics](https://gravitationalwaves.syracuse.edu/) and of [Cosmic Explorer](https://cosmicexplorer.org/).
 
 My research focuses on developing novel algorithms that fuse multiple geophysical data types with physics-informed machine learning for subsurface imaging. I am trained in both active and passive source seismics, alongside other geophysical probing methods and high-performance computing.
 
@@ -28,10 +28,9 @@ When I am not at a keyboard or out in the field, you will find me hiking, attend
 Education
 ======
 <ul class="dated-list dated-list--wide">
-  <li><span class="dated-list__date">2023 – 2028</span><span class="dated-list__text"><strong>PhD, Geophysics &amp; Seismology</strong><br>
-    Advisor: Dr. Joshua Russell<br>
-    Columbia University, Department of Earth and Environmental Sciences and Lamont-Doherty Earth Observatory (2026 – 2028)<br>
-    Syracuse University, Department of Earth and Environmental Sciences (2023 – 2026)</span></li>
+  <li><span class="dated-list__date">2023 – present</span><span class="dated-list__text"><strong>PhD, Geophysics &amp; Seismology</strong><br>
+    Lamont-Doherty Earth Observatory, Columbia University<br>
+    Advisor: Dr. Joshua Russell</span></li>
   <li><span class="dated-list__date">2017 – 2021</span><span class="dated-list__text"><strong>B.Sc., Applied Geophysics</strong><br>
     Adekunle Ajasin University, Nigeria</span></li>
 </ul>
