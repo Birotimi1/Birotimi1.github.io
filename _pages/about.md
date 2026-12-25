@@ -9,7 +9,7 @@ redirect_from:
 
 *Welcome — you have gradient descended into my local minima.*
 
-I am a PhD student in the [Department of Earth and Environmental Sciences](https://eesc.columbia.edu/) at [Columbia University](https://www.columbia.edu/) and the [Lamont-Doherty Earth Observatory](https://lamont.columbia.edu/), part of the [Columbia Climate School](https://www.climate.columbia.edu/). I began my PhD in the [Russell Seismology Group](https://jbrussell.github.io/) at [Syracuse University](https://thecollege.syr.edu/earth-sciences-department/), advised by [Dr. Joshua Russell](https://jbrussell.github.io/), and I remain affiliated with the [Syracuse University Center for Gravitational Wave Astronomy and Astrophysics](https://gravitationalwaves.syracuse.edu/) and with [Cosmic Explorer](https://cosmicexplorer.org/). My research focuses on developing novel algorithms that fuse multiple geophysical data types with physics-informed machine learning for subsurface imaging. I am trained in both active and passive source seismics, alongside other geophysical probing methods and high-performance computing.
+I am a PhD student in the [Russell Seismology Group](https://jbrussell.github.io/), advised by [Dr. Joshua Russell](https://jbrussell.github.io/), in the [Department of Earth and Environmental Sciences](https://eesc.columbia.edu/) at [Columbia University](https://www.columbia.edu/) and the [Lamont-Doherty Earth Observatory](https://lamont.columbia.edu/), part of the [Columbia Climate School](https://www.climate.columbia.edu/). I began my PhD with the group at [Syracuse University](https://thecollege.syr.edu/earth-sciences-department/), and I remain affiliated with the [Syracuse University Center for Gravitational Wave Astronomy and Astrophysics](https://gravitationalwaves.syracuse.edu/) and with [Cosmic Explorer](https://cosmicexplorer.org/). My research focuses on developing novel algorithms that fuse multiple geophysical data types with physics-informed machine learning for subsurface imaging. I am trained in both active and passive source seismics, alongside other geophysical probing methods and high-performance computing.
 
 I bring a strong combination of systems thinking, quantitative analysis, and hands-on experience integrating data, simulation, field operations, and scientific communication — with a focus on translating complex findings into actionable outcomes for diverse audiences. I specialize in identifying the limitations of traditional geophysical workflows and deploying novel AI-driven approaches to push the boundaries of scientific inversion, signal processing, wave propagation, and generative AI. My goal is to bridge the gap between theory and practice, driving energy innovation for a sustainable future.
 
@@ -27,8 +27,9 @@ Education
 ======
 <ul class="dated-list dated-list--wide">
   <li><span class="dated-list__date">2023 – 2028</span><span class="dated-list__text"><strong>PhD, Geophysics &amp; Seismology</strong><br>
+    Advisor: Dr. Joshua Russell<br>
     Columbia University, Department of Earth and Environmental Sciences and Lamont-Doherty Earth Observatory (2026 – 2028)<br>
-    Syracuse University, Department of Earth and Environmental Sciences, advisor: Dr. Joshua Russell (2023 – 2026)</span></li>
+    Syracuse University, Department of Earth and Environmental Sciences (2023 – 2026)</span></li>
   <li><span class="dated-list__date">2017 – 2021</span><span class="dated-list__text"><strong>B.Sc., Applied Geophysics</strong><br>
     Adekunle Ajasin University, Nigeria</span></li>
 </ul>
@@ -56,5 +57,5 @@ Contact
 ======
 Open to research collaborations, fieldwork, and conversations about inverse problems. I am always happy to discuss research or just chat about geophysics.
 
-- **Email:** Birotimi [at] syr [dot] edu
+- **Email:** bir2113 [at] columbia [dot] edu
 - **Office:** Department of Earth and Environmental Sciences, Lamont-Doherty Earth Observatory, Columbia University, 61 Route 9W, Palisades, NY 10964
