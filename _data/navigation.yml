@@ -1,0 +1,19 @@
+# Order of the links in the site's header.
+main:
+  - title: "Research"
+    url: /research/
+
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Talks"
+    url: /talks/
+
+  - title: "Teaching"
+    url: /teaching/
+
+  - title: "Code"
+    url: /code/
+
+  - title: "CV"
+    url: /files/Babatunde%20Rotimi%20Resume_.pdf

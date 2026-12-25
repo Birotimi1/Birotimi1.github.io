@@ -1,50 +1,37 @@
-# My Portfolio
+# Birotimi1.github.io
 
-A clean, responsive personal portfolio site hosted on GitHub Pages.
+Personal academic website of Babatunde Isaac Rotimi (geophysics & seismology, Syracuse University), live at
+https://birotimi1.github.io. Built with Jekyll from the [Academic Pages](https://github.com/academicpages/academicpages.github.io)
+template (MIT), itself based on Minimal Mistakes.
 
-## Quick Setup
+## Where things live
 
-### 1. Create your GitHub repo
+| What | File(s) |
+|---|---|
+| Site settings, name, sidebar links (Scholar, ORCID, GitHub, LinkedIn) | `_config.yml` |
+| Top menu | `_data/navigation.yml` |
+| Home page: bio, education, news, contact | `_pages/about.md` |
+| Research, Teaching, Code pages | `_pages/research.md`, `_pages/teaching.md`, `_pages/code.md` |
+| Publications (one file each) | `_publications/*.md` (`category`: `manuscripts` or `inprep`) |
+| Talks and posters (one file each) | `_talks/*.md` |
+| Profile photo | `images/Isaac.jpg` |
+| CV (PDF) | `files/Babatunde Rotimi Resume_.pdf` |
 
-Go to [github.com/new](https://github.com/new) and create a repo named:
+To add a publication or talk, copy an existing file in `_publications/` or `_talks/` and edit its front matter.
 
-```
-yourusername.github.io
-```
+## Build and deploy
 
-> Replace `yourusername` with your actual GitHub username. This naming convention tells GitHub to serve it as your site automatically.
+GitHub Actions builds and deploys the site on every push to `main` (`.github/workflows/jekyll.yml`). In the repository's
+Settings → Pages, **Source must be "GitHub Actions"**.
 
-### 2. Push this code
+## Preview locally (macOS)
 
 ```bash
-cd portfolio
-git init
-git add .
-git commit -m "Initial portfolio site"
-git branch -M main
-git remote add origin https://github.com/yourusername/yourusername.github.io.git
-git push -u origin main
+brew install ruby node                 # once
+export PATH="/opt/homebrew/opt/ruby/bin:$PATH"
+bundle install                         # once
+npm install && npm run build:js        # builds assets/js/main.min.js
+bundle exec jekyll serve -l -H localhost
 ```
 
-### 3. Enable GitHub Pages
-
-1. Go to your repo → **Settings** → **Pages**
-2. Under **Source**, select `main` branch and `/ (root)` folder
-3. Click **Save**
-
-Your site will be live at `https://yourusername.github.io` within a few minutes.
-
-## Customizing
-
-Op
-## Connecting Claude
-
-To let Claude push changes directly to this repo, connect the **GitHub connector** in Claude.ai:
-
-1. In a Claude conversation, ask to connect to GitHub
-2. Authorize the GitHub integration
-3. Claude can then create files, push commits, and manage your site
-
-## License
-
-MIT
+Then open http://localhost:4000.
