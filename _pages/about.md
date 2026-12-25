@@ -21,6 +21,8 @@ When I'm not at a keyboard or out in the field, you'll find me hiking, attending
 
 **Current focus:** inverse problems, uncertainty quantification, multimodal data fusion for subsurface imaging, ambient noise tomography, and physics-informed hybrid learning.
 
+*Bayesian Inversion · UQ · PINNs · HVSR · Surface Waves · DAS/Nodal*
+
 Education
 ======
 - **PhD, Geophysics & Seismology**, Syracuse University, 2023 – present (advisor: Dr. Joshua Russell)
@@ -44,7 +46,7 @@ News
 
 Contact
 ======
-I'm always happy to discuss research, potential collaborations, fieldwork, or just chat about geophysics and inverse problems.
+Open to research collaborations, fieldwork, and conversations about inverse problems — I'm always happy to discuss research or just chat about geophysics.
 
 - **Email:** Birotimi [at] syr [dot] edu
 - **Office:** Dept. of Earth & Environmental Sciences, Syracuse University, Syracuse, NY

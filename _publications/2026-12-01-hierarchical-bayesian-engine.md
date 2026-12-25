@@ -3,6 +3,7 @@ title: "Hierarchical Bayesian Engine for Joint Inversion of HVSR and Surface Wav
 collection: publications
 category: inprep
 permalink: /publication/hierarchical-bayesian-engine
+description: "Rotimi et al., in preparation for the Journal of Geophysical Research."
 date: 2026-12-01
 venue: 'Journal of Geophysical Research'
 venue_prefix: 'In preparation for'

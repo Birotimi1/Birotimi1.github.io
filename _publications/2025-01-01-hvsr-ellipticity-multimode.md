@@ -3,6 +3,7 @@ title: "Toward Combining Microtremor HVSR, Rayleigh Wave Ellipticity, and Multim
 collection: publications
 category: manuscripts
 permalink: /publication/2025-hvsr-ellipticity-multimode
+description: "Rotimi, Russell & García-Jerez (2025), preprint, Authorea."
 date: 2025-01-01
 venue: 'Authorea Preprints'
 venue_prefix: 'Preprint,'
