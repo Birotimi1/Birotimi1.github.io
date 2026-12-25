@@ -28,7 +28,7 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "PhD Student, Geophysics & Seismology"
   location         : "Palisades, NY"
-  employer         : "Columbia University · Lamont-Doherty Earth Observatory"
+  employer         : "Columbia University<br>Lamont-Doherty Earth Observatory"
   uri              : # URL
   email            : # shown in obfuscated form on the home page instead 
 

@@ -46,3 +46,15 @@
 .dated-list__text {
   min-width: 0;
 }
+
+/* Sidebar: let the long employer line (Columbia University · Lamont-Doherty
+   Earth Observatory) wrap under its own text instead of being cut off. */
+.author__urls li.author__desktop {
+  white-space: normal;
+  display: flex;
+  align-items: baseline;
+}
+
+.author__urls li.author__desktop > i {
+  flex: none;
+}
