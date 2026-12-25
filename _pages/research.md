@@ -5,13 +5,13 @@ permalink: /research/
 author_profile: true
 ---
 
-I use seismic waves to image Earth's shallow and deep structure, with a focus on sedimentary basins, crustal architecture, and their implications for seismic hazard. My work combines ambient noise seismology, Bayesian inversion methods, and multi-observable geophysical datasets to build high-resolution velocity models of the subsurface.
+At Columbia University and the Lamont-Doherty Earth Observatory, I use seismic waves to image the shallow and deep structure of the Earth, with a focus on sedimentary basins, crustal architecture, and their implications for seismic hazard. My work combines ambient noise seismology, Bayesian inversion methods, and multi-observable geophysical datasets to build high-resolution velocity models of the subsurface.
 
-I am also affiliated with the [Syracuse University Center for Gravitational Wave Astronomy and Astrophysics](https://gravitationalwaves.syracuse.edu/), where we are actively working on near-surface imaging for site selection for the next-generation gravitational-wave observatory [Cosmic Explorer](https://cosmicexplorer.org/).
+I remain affiliated with the [Syracuse University Center for Gravitational Wave Astronomy and Astrophysics](https://gravitationalwaves.syracuse.edu/) and with [Cosmic Explorer](https://cosmicexplorer.org/), where we are actively working on near-surface imaging for site selection for the next-generation gravitational-wave observatory.
 
 Hierarchical Bayesian Joint Inversion
 ======
-My primary research develops a Hierarchical Bayesian Inversion framework for recovering 1D shear-wave velocity structure by jointly inverting multiple seismic observables: HVSR, Rayleigh wave ellipticity, phase velocity dispersion, and group velocity dispersion. The method uses Markov chain Monte Carlo sampling with hierarchical noise estimation, where each data type's uncertainty is treated as partially unknown and solved for during the inversion. This provides rigorous uncertainty quantification and reveals how much the data actually constrain the velocity model at each depth.
+My primary research develops a Hierarchical Bayesian Inversion framework for recovering 1D shear-wave velocity structure by jointly inverting multiple seismic observables: HVSR, Rayleigh wave ellipticity, phase velocity dispersion, and group velocity dispersion. The method uses Markov chain Monte Carlo sampling with hierarchical noise estimation, where the uncertainty of each data type is treated as partially unknown and solved for during the inversion. This provides rigorous uncertainty quantification and reveals how much the data actually constrain the velocity model at each depth.
 
 *Bayesian Inference · Joint Inversion · Uncertainty Quantification · Shear-Wave Velocity*
 
